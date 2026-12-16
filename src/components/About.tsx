@@ -21,7 +21,6 @@ export const About = () => {
               <div>
                 <p className="font-semibold text-lg">IT Studies</p>
                 <p className="text-muted-foreground">Masinde Muliro University of Science and Technology</p>
-                <p className="text-sm text-muted-foreground mt-2">Graduating December 2025</p>
               </div>
             </CardContent>
           </Card>

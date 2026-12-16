@@ -5,22 +5,28 @@ import { Projects } from "@/components/Projects";
 import { Contact } from "@/components/Contact";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
-import { useScrollAnimation } from "@/hooks/use-scroll-animation";
+import { motion } from "framer-motion";
 
-const AnimatedSection = ({ children }: { children: React.ReactNode }) => {
-  const ref = useScrollAnimation();
-  return <div ref={ref}>{children}</div>;
-};
+const Section = ({ children }: { children: React.ReactNode }) => (
+  <motion.div
+    initial={{ opacity: 0, y: 32 }}
+    whileInView={{ opacity: 1, y: 0 }}
+    viewport={{ once: true, margin: "-80px" }}
+    transition={{ duration: 0.55, ease: "easeOut" }}
+  >
+    {children}
+  </motion.div>
+);
 
 const Index = () => {
   return (
     <div className="min-h-screen bg-background">
       <Navbar />
       <Hero />
-      <AnimatedSection><About /></AnimatedSection>
-      <AnimatedSection><Skills /></AnimatedSection>
-      <AnimatedSection><Projects /></AnimatedSection>
-      <AnimatedSection><Contact /></AnimatedSection>
+      <Section><About /></Section>
+      <Section><Skills /></Section>
+      <Section><Projects /></Section>
+      <Section><Contact /></Section>
       <Footer />
     </div>
   );

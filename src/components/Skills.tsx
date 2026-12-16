@@ -1,47 +1,53 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Smartphone, Cloud, Cog, Network, Code, Wrench } from "lucide-react";
+import { Smartphone, Cloud, Cog, Network, Code, Wrench, Server } from "lucide-react";
+
+const skills = [
+  {
+    title: "App Development",
+    icon: Smartphone,
+    color: "primary",
+    items: ["Flutter", "Firebase", "Authentication", "API Integration", "APK Building"],
+  },
+  {
+    title: "Backend & Payments",
+    icon: Server,
+    color: "secondary",
+    items: ["Node.js", "FastAPI", "Supabase", "PostgreSQL", "Socket.IO", "M-Pesa Daraja API"],
+  },
+  {
+    title: "Cloud & DevOps",
+    icon: Cloud,
+    color: "accent",
+    items: ["Kubernetes", "Skaffold", "Containerization", "Cloud-Native Development", "Render", "Railway"],
+  },
+  {
+    title: "Automation",
+    icon: Cog,
+    color: "primary",
+    items: ["Zapier", "n8n", "Workato", "Mendix", "Workflow Automation", "WhatsApp Bots"],
+  },
+  {
+    title: "Networking",
+    icon: Network,
+    color: "secondary",
+    items: ["MikroTik Routers", "PPPoE Setup", "3CX VoIP", "ISP Configuration"],
+  },
+  {
+    title: "Development Tools",
+    icon: Code,
+    color: "accent",
+    items: ["GitHub", "Version Control", "Collaboration", "Code Management"],
+  },
+  {
+    title: "ICT Support",
+    icon: Wrench,
+    color: "primary",
+    items: ["Hardware Troubleshooting", "Software Diagnostics", "CRM Systems", "Data Management"],
+  },
+];
 
 export const Skills = () => {
-  const skills = [
-    {
-      title: "App Development",
-      icon: Smartphone,
-      color: "primary",
-      items: ["Flutter", "Firebase", "Authentication", "API Integration", "APK Building"]
-    },
-    {
-      title: "Cloud & DevOps",
-      icon: Cloud,
-      color: "secondary",
-      items: ["Kubernetes", "Skaffold", "Containerization", "Cloud-Native Development"]
-    },
-    {
-      title: "Automation",
-      icon: Cog,
-      color: "accent",
-      items: ["Zapier", "n8n", "Workato", "Mendix", "Workflow Automation"]
-    },
-    {
-      title: "Networking",
-      icon: Network,
-      color: "primary",
-      items: ["MikroTik Routers", "PPPoE Setup", "3CX VoIP", "ISP Configuration"]
-    },
-    {
-      title: "Development Tools",
-      icon: Code,
-      color: "secondary",
-      items: ["GitHub", "Version Control", "Collaboration", "Code Management"]
-    },
-    {
-      title: "ICT Support",
-      icon: Wrench,
-      color: "accent",
-      items: ["Hardware Troubleshooting", "Software Diagnostics", "CRM Systems", "Data Management"]
-    }
-  ];
-
   return (
     <section id="skills" className="py-20 px-4 bg-muted/30">
       <div className="max-w-6xl mx-auto">
@@ -53,11 +59,11 @@ export const Skills = () => {
         </p>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {skills.map((skill, index) => {
+          {skills.map((skill) => {
             const Icon = skill.icon;
             return (
-              <Card 
-                key={index} 
+              <Card
+                key={skill.title}
                 className="border-2 hover:border-primary/50 transition-all duration-300 hover:shadow-lg"
               >
                 <CardHeader>
@@ -70,8 +76,8 @@ export const Skills = () => {
                 </CardHeader>
                 <CardContent>
                   <div className="flex flex-wrap gap-2">
-                    {skill.items.map((item, idx) => (
-                      <Badge key={idx} variant="secondary">
+                    {skill.items.map((item) => (
+                      <Badge key={item} variant="secondary">
                         {item}
                       </Badge>
                     ))}

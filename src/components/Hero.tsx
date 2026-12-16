@@ -3,7 +3,7 @@ import { ArrowRight, Github, Mail, Phone } from "lucide-react";
 
 export const Hero = () => {
   return (
-    <section className="min-h-screen flex items-center justify-center px-4 py-20 bg-gradient-to-br from-primary/10 via-secondary/5 to-accent/10">
+    <section className="min-h-screen flex items-center justify-center px-4 py-20 pt-32 bg-gradient-to-br from-primary/10 via-secondary/5 to-accent/10">
       <div className="max-w-4xl mx-auto text-center space-y-8">
         <div className="space-y-4 animate-fade-in">
           <h1 className="text-5xl md:text-7xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-primary via-secondary to-accent">
@@ -13,8 +13,8 @@ export const Hero = () => {
             Software Developer
           </p>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            Dedicated IT professional specializing in app development, cloud technologies, and ICT support. 
-            Passionate about leveraging technology to create innovative solutions.
+            Building mobile apps, automation systems, and cloud-native platforms.
+            Based in Kenya.
           </p>
         </div>
 

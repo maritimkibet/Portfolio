@@ -1,6 +1,21 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { GraduationCap, Briefcase, Code2 } from "lucide-react";
 
+const experience = [
+  {
+    role: "Software Developer",
+    company: "Freelance / Independent",
+    period: "2023 – Present",
+    details: "Building mobile apps, automation systems, and cloud-native platforms for clients and personal projects.",
+  },
+  {
+    role: "ICT Support & Fintech Operations",
+    company: "Various",
+    period: "2022 – 2023",
+    details: "Hardware/software troubleshooting, CRM systems, data management, and customer-facing fintech support.",
+  },
+];
+
 export const About = () => {
   return (
     <section id="about" className="py-20 px-4">
@@ -9,7 +24,8 @@ export const About = () => {
           About Me
         </h2>
 
-        <div className="grid md:grid-cols-2 gap-8">
+        <div className="grid md:grid-cols-2 gap-8 mb-12">
+          {/* Education */}
           <Card className="border-2 hover:border-primary/50 transition-all duration-300">
             <CardContent className="pt-6 space-y-4">
               <div className="flex items-center gap-3 mb-4">
@@ -25,37 +41,48 @@ export const About = () => {
             </CardContent>
           </Card>
 
+          {/* Summary */}
           <Card className="border-2 hover:border-secondary/50 transition-all duration-300">
             <CardContent className="pt-6 space-y-4">
               <div className="flex items-center gap-3 mb-4">
-                <div className="p-3 bg-secondary/10 rounded-lg">
-                  <Briefcase className="h-6 w-6 text-secondary" />
+                <div className="p-4 bg-primary/10 rounded-full">
+                  <Code2 className="h-6 w-6 text-primary" />
                 </div>
-                <h3 className="text-2xl font-semibold">Experience</h3>
+                <h3 className="text-2xl font-semibold">Who I Am</h3>
               </div>
-              <div>
-                <p className="text-muted-foreground">
-                  Hands-on experience in ICT support, customer service, and fintech operations. 
-                  Skilled in troubleshooting hardware/software issues, managing CRM systems, and 
-                  working with data management tools.
-                </p>
-              </div>
+              <p className="text-muted-foreground leading-relaxed">
+                Software developer building mobile apps, automation systems, and cloud-native platforms.
+                Background in IT studies at Masinde Muliro University, with hands-on experience across
+                Flutter, FastAPI, Supabase, and WhatsApp automation.
+              </p>
             </CardContent>
           </Card>
         </div>
 
-        <div className="mt-12 text-center max-w-3xl mx-auto">
-          <div className="flex justify-center mb-6">
-            <div className="p-4 bg-primary/10 rounded-full">
-              <Code2 className="h-8 w-8 text-primary" />
+        {/* Experience timeline */}
+        <div>
+          <div className="flex items-center gap-3 mb-8">
+            <div className="p-3 bg-secondary/10 rounded-lg">
+              <Briefcase className="h-6 w-6 text-secondary" />
             </div>
+            <h3 className="text-2xl font-semibold">Experience</h3>
           </div>
-          <p className="text-lg text-muted-foreground leading-relaxed">
-            I'm a software developer passionate about building innovative applications and leveraging 
-            modern technologies to solve real-world problems. With a background in IT studies at 
-            Masinde Muliro University and hands-on experience across app development, cloud technologies, 
-            and automation, I bring a comprehensive approach to every project I work on.
-          </p>
+
+          <div className="relative pl-6 border-l-2 border-border space-y-8">
+            {experience.map((item, i) => (
+              <div key={i} className="relative">
+                <span className="absolute -left-[29px] top-1 w-3 h-3 rounded-full bg-primary border-2 border-background" />
+                <div className="space-y-1">
+                  <p className="font-semibold text-lg">{item.role}</p>
+                  <div className="flex flex-wrap gap-3 items-center">
+                    <span className="text-muted-foreground text-sm">{item.company}</span>
+                    <span className="text-xs bg-muted rounded-full px-2 py-0.5 text-muted-foreground">{item.period}</span>
+                  </div>
+                  <p className="text-muted-foreground text-sm leading-relaxed pt-1">{item.details}</p>
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
       </div>
     </section>

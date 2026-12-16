@@ -5,6 +5,7 @@ import {
   Bot, Users, BookOpen, TrendingUp, Leaf, Wrench,
   Github, ExternalLink, Lock, Mail
 } from "lucide-react";
+import { SITE } from "@/lib/config";
 
 type Project = {
   title: string;
@@ -202,7 +203,7 @@ export const Projects = () => {
                     {project.walkthroughEmail && (
                       <Button size="sm" variant="outline" asChild>
                         <a
-                          href={`mailto:devbrian01@gmail.com?subject=Code walkthrough: ${project.walkthroughEmail}`}
+                          href={`mailto:${SITE.email}?subject=Code walkthrough: ${project.walkthroughEmail}`}
                         >
                           <Mail className="h-4 w-4 mr-1" /> Request walkthrough
                         </a>

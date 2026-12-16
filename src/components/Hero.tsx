@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Github, Mail, Phone } from "lucide-react";
+import { ArrowRight, Download, Github, Linkedin, Mail, Phone } from "lucide-react";
+import { SITE } from "@/lib/config";
 
 export const Hero = () => {
   return (
@@ -19,40 +20,57 @@ export const Hero = () => {
         </div>
 
         <div className="flex flex-wrap gap-4 justify-center">
-          <Button 
-            size="lg" 
+          <Button
+            size="lg"
             className="group"
-            onClick={() => document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' })}
+            onClick={() => document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" })}
           >
             View Projects
             <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
           </Button>
-          <Button 
-            size="lg" 
+          <Button
+            size="lg"
             variant="outline"
-            onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+            onClick={() => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })}
           >
             Get in Touch
+          </Button>
+          <Button size="lg" variant="outline" asChild>
+            <a href={SITE.cv} download aria-label="Download CV">
+              <Download className="mr-2 h-4 w-4" /> Download CV
+            </a>
           </Button>
         </div>
 
         <div className="flex gap-6 justify-center pt-8">
-          <a 
-            href="https://github.com/maritimkibet" 
-            target="_blank" 
+          <a
+            href={SITE.github}
+            target="_blank"
             rel="noopener noreferrer"
+            aria-label="GitHub"
             className="text-muted-foreground hover:text-primary transition-colors"
           >
             <Github className="h-6 w-6" />
           </a>
-          <a 
-            href="mailto:brianvocaldo@gmail.com"
+          <a
+            href={SITE.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+            className="text-muted-foreground hover:text-primary transition-colors"
+          >
+            <Linkedin className="h-6 w-6" />
+          </a>
+          <a
+            href={`mailto:${SITE.email}`}
+            aria-label="Email"
             className="text-muted-foreground hover:text-primary transition-colors"
           >
             <Mail className="h-6 w-6" />
           </a>
-          <a 
-            href="tel:+254740125950"
+          <a
+            href={`tel:${SITE.phone}`}
+            aria-label="Phone"
             className="text-muted-foreground hover:text-primary transition-colors"
           >
             <Phone className="h-6 w-6" />

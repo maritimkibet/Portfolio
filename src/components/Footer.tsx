@@ -1,6 +1,7 @@
-import { Github, Mail, Phone } from "lucide-react";
+import { Github, Linkedin, Mail, Phone } from "lucide-react";
+import { SITE } from "@/lib/config";
 
-const links = [
+const navLinks = [
   { label: "About", href: "#about" },
   { label: "Skills", href: "#skills" },
   { label: "Projects", href: "#projects" },
@@ -29,7 +30,7 @@ export const Footer = () => {
           <div>
             <p className="font-semibold mb-3 text-sm uppercase tracking-wider text-muted-foreground">Navigation</p>
             <ul className="space-y-2">
-              {links.map((l) => (
+              {navLinks.map((l) => (
                 <li key={l.href}>
                   <button
                     onClick={() => scrollTo(l.href)}
@@ -47,28 +48,38 @@ export const Footer = () => {
             <ul className="space-y-2">
               <li>
                 <a
-                  href="mailto:brianvocaldo@gmail.com"
+                  href={`mailto:${SITE.email}`}
                   className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors"
                 >
-                  <Mail className="h-4 w-4" /> brianvocaldo@gmail.com
+                  <Mail className="h-4 w-4" /> {SITE.email}
                 </a>
               </li>
               <li>
                 <a
-                  href="tel:+254740125950"
+                  href={`tel:${SITE.phone}`}
                   className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors"
                 >
-                  <Phone className="h-4 w-4" /> +254 740 125 950
+                  <Phone className="h-4 w-4" /> {SITE.phoneDisplay}
                 </a>
               </li>
               <li>
                 <a
-                  href="https://github.com/maritimkibet"
+                  href={SITE.github}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors"
                 >
                   <Github className="h-4 w-4" /> github.com/maritimkibet
+                </a>
+              </li>
+              <li>
+                <a
+                  href={SITE.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-2 text-sm text-muted-foreground hover:text-foreground transition-colors"
+                >
+                  <Linkedin className="h-4 w-4" /> linkedin.com/in/brian-vocaldo
                 </a>
               </li>
             </ul>

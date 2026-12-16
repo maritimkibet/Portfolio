@@ -1,6 +1,7 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Mail, Phone, Github, Lightbulb, Gamepad, BookOpen } from "lucide-react";
+import { Mail, Phone, Github, Linkedin, Lightbulb, Gamepad, BookOpen } from "lucide-react";
+import { SITE } from "@/lib/config";
 
 export const Contact = () => {
   return (
@@ -17,8 +18,8 @@ export const Contact = () => {
             </CardHeader>
             <CardContent className="space-y-6">
               <div className="space-y-4">
-                <a 
-                  href="tel:+254740125950" 
+                <a
+                  href={`tel:${SITE.phone}`}
                   className="flex items-center gap-3 p-4 rounded-lg hover:bg-primary/5 transition-colors group"
                 >
                   <div className="p-3 bg-primary/10 rounded-lg group-hover:bg-primary/20 transition-colors">
@@ -26,12 +27,12 @@ export const Contact = () => {
                   </div>
                   <div>
                     <p className="text-sm text-muted-foreground">Phone</p>
-                    <p className="font-medium">+254 740 125 950</p>
+                    <p className="font-medium">{SITE.phoneDisplay}</p>
                   </div>
                 </a>
 
-                <a 
-                  href="mailto:brianvocaldo@gmail.com"
+                <a
+                  href={`mailto:${SITE.email}`}
                   className="flex items-center gap-3 p-4 rounded-lg hover:bg-secondary/5 transition-colors group"
                 >
                   <div className="p-3 bg-secondary/10 rounded-lg group-hover:bg-secondary/20 transition-colors">
@@ -39,12 +40,12 @@ export const Contact = () => {
                   </div>
                   <div>
                     <p className="text-sm text-muted-foreground">Email</p>
-                    <p className="font-medium">brianvocaldo@gmail.com</p>
+                    <p className="font-medium">{SITE.email}</p>
                   </div>
                 </a>
 
-                <a 
-                  href="https://github.com/maritimkibet"
+                <a
+                  href={SITE.github}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 p-4 rounded-lg hover:bg-accent/5 transition-colors group"
@@ -57,15 +58,30 @@ export const Contact = () => {
                     <p className="font-medium">github.com/maritimkibet</p>
                   </div>
                 </a>
+
+                <a
+                  href={SITE.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-3 p-4 rounded-lg hover:bg-primary/5 transition-colors group"
+                >
+                  <div className="p-3 bg-primary/10 rounded-lg group-hover:bg-primary/20 transition-colors">
+                    <Linkedin className="h-5 w-5 text-primary" />
+                  </div>
+                  <div>
+                    <p className="text-sm text-muted-foreground">LinkedIn</p>
+                    <p className="font-medium">linkedin.com/in/brian-vocaldo</p>
+                  </div>
+                </a>
               </div>
 
-              <div className="pt-6">
-                <Button 
-                  className="w-full" 
+              <div className="pt-2">
+                <Button
+                  className="w-full"
                   size="lg"
-                  onClick={() => window.location.href = 'mailto:brianvocaldo@gmail.com'}
+                  asChild
                 >
-                  Send Message
+                  <a href={`mailto:${SITE.email}`}>Send Message</a>
                 </Button>
               </div>
             </CardContent>
@@ -77,7 +93,7 @@ export const Contact = () => {
             </CardHeader>
             <CardContent className="space-y-4">
               <div className="flex items-start gap-3 p-4 rounded-lg bg-primary/5">
-                <Lightbulb className="h-5 w-5 text-primary mt-1" />
+                <Lightbulb className="h-5 w-5 text-primary mt-1 shrink-0" />
                 <div>
                   <p className="font-semibold">Innovation</p>
                   <p className="text-sm text-muted-foreground">
@@ -87,7 +103,7 @@ export const Contact = () => {
               </div>
 
               <div className="flex items-start gap-3 p-4 rounded-lg bg-secondary/5">
-                <BookOpen className="h-5 w-5 text-secondary mt-1" />
+                <BookOpen className="h-5 w-5 text-secondary mt-1 shrink-0" />
                 <div>
                   <p className="font-semibold">Continuous Learning</p>
                   <p className="text-sm text-muted-foreground">
@@ -97,7 +113,7 @@ export const Contact = () => {
               </div>
 
               <div className="flex items-start gap-3 p-4 rounded-lg bg-accent/5">
-                <Gamepad className="h-5 w-5 text-accent mt-1" />
+                <Gamepad className="h-5 w-5 text-accent mt-1 shrink-0" />
                 <div>
                   <p className="font-semibold">Gaming Enthusiast</p>
                   <p className="text-sm text-muted-foreground">

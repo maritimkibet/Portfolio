@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Download, Github, Linkedin, Mail, Phone, Zap } from "lucide-react";
+import { ArrowRight, Github, Linkedin, Mail, Phone, Zap } from "lucide-react";
 import { SITE } from "@/lib/config";
 import { useTyping } from "@/hooks/use-typing";
 import { motion } from "framer-motion";
@@ -71,11 +71,7 @@ export const Hero = () => {
           >
             Get in Touch
           </Button>
-          <Button size="lg" variant="outline" asChild>
-            <a href={SITE.cv} download aria-label="Download CV">
-              <Download className="mr-2 h-4 w-4" /> Download CV
-            </a>
-          </Button>
+
         </motion.div>
 
         <motion.div

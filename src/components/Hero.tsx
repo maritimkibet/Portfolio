@@ -20,14 +20,19 @@ export const Hero = () => {
         >
           {/* Currently building badge */}
           <div className="flex justify-center mb-2">
-            <span className="inline-flex items-center gap-2 text-xs font-medium px-3 py-1.5 rounded-full border border-primary/30 bg-primary/5 text-primary">
+            <a
+              href="https://autoagent-80pp.onrender.com/web/onboard.html"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 text-xs font-medium px-3 py-1.5 rounded-full border border-primary/30 bg-primary/5 text-primary hover:bg-primary/10 hover:border-primary/60 transition-colors"
+            >
               <span className="relative flex h-2 w-2">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary opacity-75" />
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-primary" />
               </span>
               <Zap className="h-3 w-3" />
-              Currently building: AutoAgent Kenya
-            </span>
+              Currently building: AutoAgent Kenya ↗
+            </a>
           </div>
 
           <h1 className="text-5xl md:text-7xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-primary via-secondary to-accent">

@@ -6,13 +6,13 @@ const experience = [
     role: "Software Developer",
     company: "Freelance / Independent",
     period: "2023 – Present",
-    details: "Building mobile apps, automation systems, and cloud-native platforms for clients and personal projects.",
+    details: "Built and shipped Flutter apps, WhatsApp automation bots, and backend APIs for clients. Projects include a multi-tenant AI agent platform (AutoAgent Kenya), a domestic worker marketplace with M-Pesa payments (Mdadda), and a poetry community app (InkCircle) that went live.",
   },
   {
     role: "ICT Support & Fintech Operations",
     company: "Various",
     period: "2022 – 2023",
-    details: "Hardware/software troubleshooting, CRM systems, data management, and customer-facing fintech support.",
+    details: "Handled hardware diagnostics, software troubleshooting, and day-to-day CRM data work. Working directly with customers in fintech taught me to build things that hold up under real-world use, not just in dev.",
   },
 ];
 
@@ -21,7 +21,7 @@ export const About = () => {
     <section id="about" className="py-20 px-4">
       <div className="max-w-6xl mx-auto">
         <h2 className="text-4xl md:text-5xl font-bold text-center mb-12 bg-clip-text text-transparent bg-gradient-to-r from-primary to-secondary">
-          About Me
+          A bit about me
         </h2>
 
         <div className="grid md:grid-cols-2 gap-8 mb-12">
@@ -51,9 +51,11 @@ export const About = () => {
                 <h3 className="text-2xl font-semibold">Who I Am</h3>
               </div>
               <p className="text-muted-foreground leading-relaxed">
-                Software developer building mobile apps, automation systems, and cloud-native platforms.
-                Background in IT studies at Masinde Muliro University, with hands-on experience across
-                Flutter, FastAPI, Supabase, and WhatsApp automation.
+                I'm a self-driven developer from Kenya. I picked up Flutter, then FastAPI, then Supabase
+                — mostly by building things and breaking them. I'm drawn to problems that have real
+                friction: payments that fail, bots that need to understand context, apps that have to
+                work for people who aren't particularly tech-savvy. Most of what I build sits at that
+                intersection.
               </p>
             </CardContent>
           </Card>

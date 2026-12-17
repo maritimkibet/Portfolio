@@ -1,49 +1,43 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Smartphone, Cloud, Cog, Network, Code, Wrench, Server } from "lucide-react";
+import { Smartphone, Cloud, Cog, Network, Wrench, Server } from "lucide-react";
 
 const skills = [
   {
-    title: "App Development",
+    title: "Mobile",
     icon: Smartphone,
     color: "primary",
-    items: ["Flutter", "Firebase", "Authentication", "API Integration", "APK Building"],
+    items: ["Flutter", "Firebase", "Logto", "M-Pesa Daraja API", "Play Store"],
   },
   {
-    title: "Backend & Payments",
+    title: "Backend",
     icon: Server,
     color: "secondary",
-    items: ["Node.js", "FastAPI", "Supabase", "PostgreSQL", "Socket.IO", "M-Pesa Daraja API"],
+    items: ["Node.js", "FastAPI", "Supabase", "PostgreSQL", "Socket.IO", "Railway", "Render"],
   },
   {
     title: "Cloud & DevOps",
     icon: Cloud,
     color: "accent",
-    items: ["Kubernetes", "Skaffold", "Containerization", "Cloud-Native Development", "Render", "Railway"],
+    items: ["Kubernetes", "Skaffold", "Docker", "Netlify", "GitHub Actions"],
   },
   {
-    title: "Automation",
+    title: "Automation & AI",
     icon: Cog,
     color: "primary",
-    items: ["Zapier", "n8n", "Workato", "Mendix", "Workflow Automation", "WhatsApp Bots"],
+    items: ["Baileys (WhatsApp)", "n8n", "Zapier", "Groq", "Gemini", "OpenRouter"],
   },
   {
     title: "Networking",
     icon: Network,
     color: "secondary",
-    items: ["MikroTik Routers", "PPPoE Setup", "3CX VoIP", "ISP Configuration"],
+    items: ["MikroTik", "PPPoE", "3CX VoIP", "ISP Configuration"],
   },
   {
-    title: "Development Tools",
-    icon: Code,
-    color: "accent",
-    items: ["GitHub", "Version Control", "Collaboration", "Code Management"],
-  },
-  {
-    title: "ICT Support",
+    title: "Tools",
     icon: Wrench,
-    color: "primary",
-    items: ["Hardware Troubleshooting", "Software Diagnostics", "CRM Systems", "Data Management"],
+    color: "accent",
+    items: ["Git", "GitHub", "Figma", "Postman", "VS Code"],
   },
 ];
 
@@ -52,10 +46,10 @@ export const Skills = () => {
     <section id="skills" className="py-20 px-4 bg-muted/30">
       <div className="max-w-6xl mx-auto">
         <h2 className="text-4xl md:text-5xl font-bold text-center mb-4 bg-clip-text text-transparent bg-gradient-to-r from-primary to-accent">
-          Technical Strengths
+          What I work with
         </h2>
         <p className="text-center text-muted-foreground mb-12 text-lg">
-          A comprehensive toolkit for modern technology solutions
+          Tools I've used in real projects, not just tutorials
         </p>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">

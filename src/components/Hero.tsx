@@ -4,7 +4,7 @@ import { SITE } from "@/lib/config";
 import { useTyping } from "@/hooks/use-typing";
 import { motion } from "framer-motion";
 
-const WORDS = ["mobile apps", "automation systems", "cloud-native platforms"];
+const WORDS = ["WhatsApp bots", "Flutter apps", "things that actually ship"];
 
 export const Hero = () => {
   const typed = useTyping(WORDS);
@@ -34,16 +34,14 @@ export const Hero = () => {
             Brian Kibet
           </h1>
           <p className="text-xl md:text-2xl text-muted-foreground font-medium">
-            Software Developer
+            Software Developer — Nairobi, Kenya
           </p>
           <p className="text-lg text-muted-foreground max-w-2xl mx-auto min-h-[2rem]">
-            Building{" "}
+            I build{" "}
             <span className="text-foreground font-medium">
               {typed}
               <span className="animate-pulse">|</span>
             </span>
-            <br />
-            <span className="text-sm">Based in Kenya.</span>
           </p>
         </motion.div>
 
